@@ -98,12 +98,6 @@ The required R packages should be installed before running the analysis.
 4. Run `data_preparation.R` to prepare the analytical dataset.
 5. Run `analysis.R` to conduct the synthetic control analysis and generate the empirical outputs.
 
-## 10. Collaboration
-
-This repository is maintained as part of the ECOM 185 Applied Microeconomics group research project.
-
-GitHub is used for version control, research documentation and collaboration between group members.
-
 ## 11. Acknowledgements
 
 The project uses data sourced from the OECD. Appropriate data citations and references should be included in the final research report.
