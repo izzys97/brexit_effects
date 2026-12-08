@@ -1,0 +1,13 @@
+MEASURE,Measure,UNIT_MEASURE,Unit of measure
+GDP,Gross domestic product,PT_NAT,Percentage of national value
+GDP,Gross domestic product,USD_PPP_PS,"US dollars per person, PPP converted"
+GDP,Gross domestic product,USD_PPP,"US dollars, PPP converted"
+EMPW,Employment at place of work,PS,Persons
+LAB_PROD,Labour productivity,USD_PPP_WR,"US dollars per worker, PPP converted"
+POP_DEN,Population density,PS_KM2,Persons per square kilometer
+URB_AREA,Urbanised area,KM2,Square kilometres
+URB_AREA,Urbanised area,M2_PS,Square metres per person
+NA,NA,Y15T64,From 15 to 64 years
+NA,NA,_T,Total
+NA,NA,Y_GE65,65 years or over
+NA,NA,Y_LT15,Less than 15 years
