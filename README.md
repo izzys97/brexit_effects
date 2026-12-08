@@ -59,7 +59,7 @@ brexit_effects/
 │   └── variable_key.csv
 │
 ├── .gitignore
-├── ECOM 185 - Applied Micro in R.Rproj
+├── brexit_effects.Rproj
 ├── plot3.pdf
 └── plot4.pdf
 ```
